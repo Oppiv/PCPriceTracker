@@ -1,0 +1,118 @@
+
+
+    .rec{
+        background-color: rgba(128, 255, 0, 0.384);
+        padding: 10px;
+        
+    }
+
+    .div_cpu{
+        font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+
+    }
+
+    .div_cpu_list_item {
+            background-color: #fff;
+            border-radius: 8px;
+            text-align: center;
+            width: 200px; 
+            display: flex;
+            flex-direction: column; 
+            margin: 20px;
+
+        }
+
+        .div_cpu_list_item_title {
+            padding: 15px;
+            font-size: 1.2em;
+
+        }
+
+    .label{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .nav_li{
+        transition: 0.4s;
+    }
+
+    .nav_li:hover{
+        transform: scale(1.2);
+    }
+
+    p{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h3{
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .nav_ul{
+        list-style-type: none;
+    }
+
+    .nav_ul_1:hover{
+        color: black;
+        transform: scale(1.2);
+    }
+
+    .nav_ul_1{
+        color: grey;
+        font-weight: 700;
+        transition: 1s;
+    }
+
+    .nav{
+        max-width: 17%;
+        line-height: 1.5;
+    }
+
+    nav a {
+        text-decoration: none;
+    }
+
+    h1{
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    .sbutton{
+        background-color: rgba(210, 105, 30, 0.486);
+        transition: 0.25s;
+        border-radius: 30px;
+        border: none;
+    }
+
+    .sbutton2{
+        background-color: rgba(128, 128, 128, 0.568);
+        transition: 0.25s;
+        border-radius: 30px;
+        border: none;
+    }
+    
+    .sbutton:hover{
+        color: white;
+        background-color: chocolate;
+        scale: 1.07;
+    }
+
+    .sbutton2:hover{
+        color: rgb(255, 255, 255);
+        background-color: gray;
+        scale: 1.07;
+    }
+    
+    .search {
+        text-align: center;
+    }
+
+    .title {
+        color: chocolate;
+        text-align: center;
+    }
+
